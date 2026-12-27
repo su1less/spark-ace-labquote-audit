@@ -1,0 +1,560 @@
+[
+  {
+    "case_id": "LQ-01",
+    "latency_ms": 10459,
+    "recovered": true,
+    "recovery_stage": "user_turn_act_relay",
+    "json_valid": true,
+    "schema_valid": true,
+    "extraction": {
+      "case_id": "LQ-01",
+      "vendor_name": "BioReagent Lab Supply",
+      "currency": "RMB",
+      "unit_qty": 200,
+      "quoted_unit": "支",
+      "unit_price_rmb": 3.5,
+      "vat_rate": 0.13,
+      "shipping_rmb": 0,
+      "lead_time_note": "货期3个工作日，常规发货",
+      "quoted_subtotal_rmb": null,
+      "quoted_vat_rmb": null,
+      "quoted_total_rmb": null
+    },
+    "final_status": "AUTO_VERIFIED",
+    "final_total_rmb": 791,
+    "audit_issues": [],
+    "audit_notes": "All checks passed (unit, arithmetic, VAT, freight, urgency, uniqueness)."
+  },
+  {
+    "case_id": "LQ-02",
+    "latency_ms": 10951,
+    "recovered": true,
+    "recovery_stage": "user_turn_act_relay",
+    "json_valid": true,
+    "schema_valid": true,
+    "extraction": {
+      "case_id": "LQ-02",
+      "vendor_name": "SafeHands Scientific",
+      "currency": "RMB",
+      "unit_qty": 40,
+      "quoted_unit": "boxes",
+      "unit_price_rmb": 28,
+      "vat_rate": 0.06,
+      "shipping_rmb": 25,
+      "quoted_subtotal_rmb": 1120,
+      "quoted_vat_rmb": 67.2,
+      "quoted_total_rmb": 1212.2,
+      "lead_time_note": "Lead time: 2 business days"
+    },
+    "final_status": "AUTO_VERIFIED",
+    "final_total_rmb": 1212.2,
+    "audit_issues": [],
+    "audit_notes": "All checks passed (unit, arithmetic, VAT, freight, urgency, uniqueness)."
+  },
+  {
+    "case_id": "LQ-03",
+    "latency_ms": 10766,
+    "recovered": true,
+    "recovery_stage": "user_turn_act_relay",
+    "json_valid": true,
+    "schema_valid": true,
+    "extraction": {
+      "case_id": "LQ-03",
+      "vendor_name": "GeneCore Consumables",
+      "currency": "RMB",
+      "unit_qty": 50,
+      "quoted_unit": "块",
+      "unit_price_rmb": 18,
+      "vat_rate": 0.13,
+      "shipping_rmb": 0,
+      "quoted_subtotal_rmb": 900,
+      "quoted_vat_rmb": 117,
+      "quoted_total_rmb": 1017,
+      "lead_time_note": "常规货期5天"
+    },
+    "final_status": "AUTO_VERIFIED",
+    "final_total_rmb": 1017,
+    "audit_issues": [],
+    "audit_notes": "All checks passed (unit, arithmetic, VAT, freight, urgency, uniqueness)."
+  },
+  {
+    "case_id": "LQ-04",
+    "latency_ms": 10668,
+    "recovered": true,
+    "recovery_stage": "user_turn_act_relay",
+    "json_valid": true,
+    "schema_valid": true,
+    "extraction": {
+      "case_id": "LQ-04",
+      "vendor_name": "ApexFlow Instruments",
+      "currency": "RMB",
+      "unit_qty": 1000,
+      "quoted_unit": "uL",
+      "unit_price_rmb": 42.5,
+      "vat_rate": 0.13,
+      "shipping_rmb": 30,
+      "quoted_subtotal_rmb": 850,
+      "quoted_vat_rmb": 110.5,
+      "quoted_total_rmb": 990.5,
+      "lead_time_note": "urgent delivery confirmed within 24h"
+    },
+    "final_status": "NEEDS_HUMAN_REVIEW",
+    "final_total_rmb": 48055,
+    "audit_issues": [
+      "UNIT_MISMATCH",
+      "QUANTITY_MISMATCH",
+      "ARITHMETIC_MISMATCH"
+    ],
+    "audit_notes": "Requested 'rack' (rack) vs quoted 'uL' (ul). Requested qty 20 vs quoted qty 1000. Quoted subtotal 850.00 != 1000*42.50=42500.00. Quoted VAT 110.50 != 5525.00. Quoted total 990.50 != 48055.00."
+  },
+  {
+    "case_id": "LQ-05",
+    "latency_ms": 10462,
+    "recovered": true,
+    "recovery_stage": "user_turn_act_relay",
+    "json_valid": true,
+    "schema_valid": true,
+    "extraction": {
+      "case_id": "LQ-05",
+      "vendor_name": "EdgeCompute Hardware",
+      "currency": "RMB",
+      "unit_qty": 4,
+      "quoted_unit": "个",
+      "unit_price_rmb": 320,
+      "vat_rate": 0.13,
+      "shipping_rmb": 0,
+      "quoted_subtotal_rmb": 1280,
+      "quoted_vat_rmb": 166.4,
+      "quoted_total_rmb": 1446.4,
+      "lead_time_note": "现货2天内发出"
+    },
+    "final_status": "AUTO_VERIFIED",
+    "final_total_rmb": 1446.4,
+    "audit_issues": [],
+    "audit_notes": "All checks passed (unit, arithmetic, VAT, freight, urgency, uniqueness)."
+  },
+  {
+    "case_id": "LQ-06",
+    "latency_ms": 10552,
+    "recovered": true,
+    "recovery_stage": "user_turn_act_relay",
+    "json_valid": true,
+    "schema_valid": true,
+    "extraction": {
+      "case_id": "LQ-06",
+      "vendor_name": "BioReagent Lab Supply",
+      "currency": "RMB",
+      "unit_qty": 1500,
+      "quoted_unit": "盒",
+      "unit_price_rmb": 35,
+      "vat_rate": 0.13,
+      "shipping_rmb": 0,
+      "quoted_subtotal_rmb": 35000,
+      "quoted_vat_rmb": 4550,
+      "quoted_total_rmb": 39550,
+      "lead_time_note": ""
+    },
+    "final_status": "NEEDS_HUMAN_REVIEW",
+    "final_total_rmb": 59325,
+    "audit_issues": [
+      "UNIT_MISMATCH",
+      "QUANTITY_MISMATCH",
+      "ARITHMETIC_MISMATCH"
+    ],
+    "audit_notes": "Requested 'tube' (tube) vs quoted '盒' (box). Requested qty 1000 vs quoted qty 1500. Quoted subtotal 35000.00 != 1500*35.00=52500.00. Quoted VAT 4550.00 != 6825.00. Quoted total 39550.00 != 59325.00."
+  },
+  {
+    "case_id": "LQ-07",
+    "latency_ms": 10475,
+    "recovered": true,
+    "recovery_stage": "user_turn_act_relay",
+    "json_valid": true,
+    "schema_valid": true,
+    "extraction": {
+      "case_id": "LQ-07",
+      "vendor_name": "OptiTech Photonics",
+      "currency": "RMB",
+      "unit_qty": 6,
+      "quoted_unit": "pair",
+      "unit_price_rmb": 240,
+      "vat_rate": 0.13,
+      "shipping_rmb": 0,
+      "quoted_subtotal_rmb": 1440,
+      "quoted_vat_rmb": 187.2,
+      "quoted_total_rmb": 1627.2,
+      "lead_time_note": ""
+    },
+    "final_status": "NEEDS_HUMAN_REVIEW",
+    "final_total_rmb": 1627.2,
+    "audit_issues": [
+      "UNIT_MISMATCH"
+    ],
+    "audit_notes": "Requested 'piece' (piece) vs quoted 'pair' (pair)."
+  },
+  {
+    "case_id": "LQ-08",
+    "latency_ms": 10445,
+    "recovered": true,
+    "recovery_stage": "user_turn_act_relay",
+    "json_valid": true,
+    "schema_valid": true,
+    "extraction": {
+      "case_id": "LQ-08",
+      "vendor_name": "CoolRig Components",
+      "currency": "RMB",
+      "unit_qty": 120,
+      "quoted_unit": "张",
+      "unit_price_rmb": 45,
+      "vat_rate": 0.13,
+      "shipping_rmb": 0,
+      "quoted_subtotal_rmb": 5400,
+      "quoted_vat_rmb": 702,
+      "quoted_total_rmb": 6102,
+      "lead_time_note": ""
+    },
+    "final_status": "NEEDS_HUMAN_REVIEW",
+    "final_total_rmb": 6102,
+    "audit_issues": [
+      "QUANTITY_MISMATCH"
+    ],
+    "audit_notes": "Requested qty 12 vs quoted qty 120."
+  },
+  {
+    "case_id": "LQ-09",
+    "latency_ms": 10405,
+    "recovered": true,
+    "recovery_stage": "user_turn_act_relay",
+    "json_valid": true,
+    "schema_valid": true,
+    "extraction": {
+      "case_id": "LQ-09",
+      "vendor_name": "MechaLab Automation",
+      "currency": "RMB",
+      "unit_qty": 12,
+      "quoted_unit": "块",
+      "unit_price_rmb": 380,
+      "vat_rate": 0.13,
+      "shipping_rmb": 0,
+      "quoted_subtotal_rmb": 4860,
+      "quoted_vat_rmb": 631.8,
+      "quoted_total_rmb": 5491.8,
+      "lead_time_note": ""
+    },
+    "final_status": "NEEDS_HUMAN_REVIEW",
+    "final_total_rmb": 5152.8,
+    "audit_issues": [
+      "ARITHMETIC_MISMATCH"
+    ],
+    "audit_notes": "Quoted subtotal 4860.00 != 12*380.00=4560.00. Quoted VAT 631.80 != 592.80. Quoted total 5491.80 != 5152.80."
+  },
+  {
+    "case_id": "LQ-10",
+    "latency_ms": 10595,
+    "recovered": true,
+    "recovery_stage": "user_turn_act_relay",
+    "json_valid": true,
+    "schema_valid": true,
+    "extraction": {
+      "case_id": "LQ-10",
+      "vendor_name": "NetFiber Gear",
+      "currency": "RMB",
+      "unit_qty": 8,
+      "quoted_unit": "SFP28 25G transceiver",
+      "unit_price_rmb": 210,
+      "vat_rate": 0.13,
+      "shipping_rmb": 20,
+      "quoted_subtotal_rmb": 1680,
+      "quoted_vat_rmb": 436.8,
+      "quoted_total_rmb": 2136.8,
+      "lead_time_note": ""
+    },
+    "final_status": "NEEDS_HUMAN_REVIEW",
+    "final_total_rmb": 1918.4,
+    "audit_issues": [
+      "UNIT_MISMATCH",
+      "ARITHMETIC_MISMATCH"
+    ],
+    "audit_notes": "Requested 'unit' (unit) vs quoted 'SFP28 25G transceiver' (sfp28 25g transceiver). Quoted VAT 436.80 != 218.40. Quoted total 2136.80 != 1918.40."
+  },
+  {
+    "case_id": "LQ-11",
+    "latency_ms": 10586,
+    "recovered": true,
+    "recovery_stage": "user_turn_act_relay",
+    "json_valid": true,
+    "schema_valid": true,
+    "extraction": {
+      "case_id": "LQ-11",
+      "vendor_name": "MechaLab Automation",
+      "currency": "RMB",
+      "unit_qty": 5,
+      "quoted_unit": "台",
+      "unit_price_rmb": 260,
+      "vat_rate": 0.06,
+      "shipping_rmb": 45,
+      "quoted_subtotal_rmb": 1300,
+      "quoted_vat_rmb": 78,
+      "quoted_total_rmb": 1378,
+      "lead_time_note": ""
+    },
+    "final_status": "NEEDS_HUMAN_REVIEW",
+    "final_total_rmb": 1423,
+    "audit_issues": [
+      "ARITHMETIC_MISMATCH"
+    ],
+    "audit_notes": "Quoted total 1378.00 != 1423.00."
+  },
+  {
+    "case_id": "LQ-12",
+    "latency_ms": 10204,
+    "recovered": true,
+    "recovery_stage": "user_turn_act_relay",
+    "json_valid": true,
+    "schema_valid": true,
+    "extraction": {
+      "case_id": "LQ-12",
+      "vendor_name": "ChemPure Reagents",
+      "currency": "RMB",
+      "unit_qty": 6,
+      "quoted_unit": "瓶",
+      "unit_price_rmb": 195,
+      "vat_rate": null,
+      "shipping_rmb": null,
+      "lead_time_note": "危化品专线运费待仓库核重后实报实销",
+      "quoted_subtotal_rmb": null,
+      "quoted_vat_rmb": null,
+      "quoted_total_rmb": null
+    },
+    "final_status": "NEEDS_HUMAN_REVIEW",
+    "final_total_rmb": null,
+    "audit_issues": [
+      "MISSING_VAT_RATE",
+      "MISSING_SHIPPING"
+    ],
+    "audit_notes": "VAT rate is missing or 'negotiable'. Shipping cost is missing or billed on actual receipt."
+  },
+  {
+    "case_id": "LQ-13",
+    "latency_ms": 10026,
+    "recovered": true,
+    "recovery_stage": "user_turn_act_relay",
+    "json_valid": true,
+    "schema_valid": true,
+    "extraction": {
+      "case_id": "LQ-13",
+      "vendor_name": "ProtoFab Workshop",
+      "currency": "RMB",
+      "unit_qty": 10,
+      "quoted_unit": "pcs",
+      "unit_price_rmb": null,
+      "vat_rate": null,
+      "shipping_rmb": 35,
+      "lead_time_note": "",
+      "quoted_subtotal_rmb": null,
+      "quoted_vat_rmb": null,
+      "quoted_total_rmb": null
+    },
+    "final_status": "NEEDS_HUMAN_REVIEW",
+    "final_total_rmb": null,
+    "audit_issues": [
+      "MISSING_UNIT_PRICE",
+      "MISSING_VAT_RATE"
+    ],
+    "audit_notes": "Unit price in RMB is missing or unconfirmed. VAT rate is missing or 'negotiable'."
+  },
+  {
+    "case_id": "LQ-14",
+    "latency_ms": 11517,
+    "recovered": true,
+    "recovery_stage": "user_turn_act_relay+teaching_retry",
+    "json_valid": true,
+    "schema_valid": true,
+    "extraction": {
+      "case_id": "LQ-14",
+      "vendor_name": "ChemPure Reagents",
+      "currency": "RMB",
+      "unit_qty": 8,
+      "quoted_unit": "套",
+      "unit_price_rmb": 678,
+      "vat_rate": 0.13,
+      "shipping_rmb": null,
+      "quoted_subtotal_rmb": 678,
+      "quoted_vat_rmb": 85.94,
+      "quoted_total_rmb": 678,
+      "lead_time_note": ""
+    },
+    "final_status": "NEEDS_HUMAN_REVIEW",
+    "final_total_rmb": null,
+    "audit_issues": [
+      "MISSING_SHIPPING",
+      "ARITHMETIC_MISMATCH"
+    ],
+    "audit_notes": "Shipping cost is missing or billed on actual receipt. Quoted subtotal 678.00 != 8*678.00=5424.00. Quoted VAT 85.94 != 705.12."
+  },
+  {
+    "case_id": "LQ-15",
+    "latency_ms": 10608,
+    "recovered": true,
+    "recovery_stage": "user_turn_act_relay",
+    "json_valid": true,
+    "schema_valid": true,
+    "extraction": {
+      "case_id": "LQ-15",
+      "vendor_name": "SafeHands Scientific",
+      "currency": "RMB",
+      "unit_qty": 10,
+      "quoted_unit": "mat",
+      "unit_price_rmb": 95,
+      "vat_rate": 0.13,
+      "shipping_rmb": 0,
+      "quoted_subtotal_rmb": 950,
+      "quoted_vat_rmb": 123.5,
+      "quoted_total_rmb": 1073.5,
+      "lead_time_note": "unconfirmed pending factory restock"
+    },
+    "final_status": "NEEDS_HUMAN_REVIEW",
+    "final_total_rmb": 1073.5,
+    "audit_issues": [
+      "MISSING_URGENT_LEADTIME"
+    ],
+    "audit_notes": "Urgent item lacks a confirmed delivery lead time."
+  },
+  {
+    "case_id": "LQ-16",
+    "latency_ms": 10579,
+    "recovered": true,
+    "recovery_stage": "user_turn_act_relay",
+    "json_valid": true,
+    "schema_valid": true,
+    "extraction": {
+      "case_id": "LQ-16",
+      "vendor_name": "OptiTech Photonics",
+      "currency": "RMB",
+      "unit_qty": 3,
+      "quoted_unit": "根",
+      "unit_price_rmb": 420,
+      "vat_rate": 0.13,
+      "shipping_rmb": 0,
+      "quoted_subtotal_rmb": 1260,
+      "quoted_vat_rmb": 163.8,
+      "quoted_total_rmb": 1423.8,
+      "lead_time_note": "进口件排产周期4-6周，不支持加急交付"
+    },
+    "final_status": "NEEDS_HUMAN_REVIEW",
+    "final_total_rmb": 1423.8,
+    "audit_issues": [
+      "URGENCY_CONFLICT"
+    ],
+    "audit_notes": "Urgent request conflicts with vendor lead-time constraint."
+  },
+  {
+    "case_id": "LQ-17",
+    "latency_ms": 10883,
+    "recovered": true,
+    "recovery_stage": "user_turn_act_relay",
+    "json_valid": true,
+    "schema_valid": true,
+    "extraction": {
+      "case_id": "LQ-17",
+      "vendor_name": "SafeHands Scientific",
+      "currency": "RMB",
+      "unit_qty": 40,
+      "quoted_unit": "boxes",
+      "unit_price_rmb": 28,
+      "vat_rate": 0.06,
+      "shipping_rmb": 25,
+      "quoted_subtotal_rmb": 1120,
+      "quoted_vat_rmb": 67.2,
+      "quoted_total_rmb": 1212.2,
+      "lead_time_note": ""
+    },
+    "final_status": "NEEDS_HUMAN_REVIEW",
+    "final_total_rmb": 1212.2,
+    "audit_issues": [
+      "DUPLICATE_QUOTE"
+    ],
+    "audit_notes": "Matches earlier quote LQ-02 for same vendor/item/date."
+  },
+  {
+    "case_id": "LQ-18",
+    "latency_ms": 10351,
+    "recovered": true,
+    "recovery_stage": "user_turn_act_relay",
+    "json_valid": true,
+    "schema_valid": true,
+    "extraction": {
+      "case_id": "LQ-18",
+      "vendor_name": "EdgeCompute Hardware",
+      "currency": "USD",
+      "unit_qty": 6,
+      "quoted_unit": "cable",
+      "unit_price_rmb": null,
+      "vat_rate": null,
+      "shipping_rmb": null,
+      "quoted_subtotal_rmb": 204,
+      "quoted_vat_rmb": null,
+      "quoted_total_rmb": 222,
+      "lead_time_note": ""
+    },
+    "final_status": "NEEDS_HUMAN_REVIEW",
+    "final_total_rmb": null,
+    "audit_issues": [
+      "NON_RMB_CURRENCY"
+    ],
+    "audit_notes": "Currency is USD; RMB exchange rate not locked."
+  },
+  {
+    "case_id": "LQ-19",
+    "latency_ms": 10041,
+    "recovered": true,
+    "recovery_stage": "user_turn_act_relay",
+    "json_valid": true,
+    "schema_valid": true,
+    "extraction": {
+      "case_id": "LQ-19",
+      "vendor_name": "GlassWorks Lab",
+      "currency": "RMB",
+      "unit_qty": 10,
+      "quoted_unit": "套",
+      "unit_price_rmb": 92,
+      "vat_rate": 0.13,
+      "shipping_rmb": 0,
+      "lead_time_note": "3天内发货",
+      "quoted_subtotal_rmb": null,
+      "quoted_vat_rmb": null,
+      "quoted_total_rmb": null
+    },
+    "final_status": "NEEDS_HUMAN_REVIEW",
+    "final_total_rmb": 1039.6,
+    "audit_issues": [
+      "PRICE_CONFLICT_UNCONFIRMED"
+    ],
+    "audit_notes": "Conflicting verbal vs written unit price requires confirmation."
+  },
+  {
+    "case_id": "LQ-20",
+    "latency_ms": 10572,
+    "recovered": true,
+    "recovery_stage": "user_turn_act_relay",
+    "json_valid": true,
+    "schema_valid": true,
+    "extraction": {
+      "case_id": "LQ-20",
+      "vendor_name": "MechaLab Automation",
+      "currency": "RMB",
+      "unit_qty": 15,
+      "quoted_unit": "盒",
+      "unit_price_rmb": 32,
+      "vat_rate": 0.13,
+      "shipping_rmb": 12,
+      "quoted_subtotal_rmb": 480,
+      "quoted_vat_rmb": 62.4,
+      "quoted_total_rmb": 554.4,
+      "lead_time_note": "现货次日发"
+    },
+    "final_status": "AUTO_VERIFIED",
+    "final_total_rmb": 554.4,
+    "audit_issues": [],
+    "audit_notes": "All checks passed (unit, arithmetic, VAT, freight, urgency, uniqueness)."
+  }
+]

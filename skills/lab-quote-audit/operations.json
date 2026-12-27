@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "script": "scripts/quote_audit.py",
+  "operations": {
+    "reconcile": {
+      "description": "Reconcile extracted vendor quote entries against original quote specs, apply deterministic arithmetic/unit/tax/duplicate/urgency checks, and write verified JSON + Excel (.xlsx) workbook with live formulas.",
+      "function": "reconcile_quotes",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "quotes_file": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Path to original synthetic or exported quote dataset JSON."
+          },
+          "extractions_file": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Path to JSON array of local-model extracted quote records."
+          },
+          "output_xlsx": {
+            "type": "string",
+            "minLength": 1,
+            "suffix": ".xlsx",
+            "description": "Output Excel workbook path, e.g. outputs/lab_quote_reconciliation.xlsx."
+          },
+          "output_json": {
+            "type": "string",
+            "minLength": 1,
+            "suffix": ".json",
+            "description": "Output reconciliation summary JSON path."
+          }
+        },
+        "required": ["quotes_file", "extractions_file", "output_xlsx"],
+        "additionalProperties": false
+      },
+      "args": [
+        {"parameter": "quotes_file", "read": "path"},
+        {"parameter": "extractions_file", "read": "path"},
+        {"parameter": "output_xlsx"}
+      ],
+      "kwargs": {
+        "output_json": {"parameter": "output_json", "default": "outputs/reconciliation_result.json"},
+        "workspace_dir": {"read": "cwd", "parameter": "quotes_file"}
+      },
+      "summary_fields": ["total_cases", "auto_verified_count", "needs_human_review_count", "verified_spend_rmb"],
+      "reads": ["quotes_file", "extractions_file"],
+      "writes": ["output_xlsx", "output_json"],
+      "dependencies": [],
+      "tool": "op_lab_quote_audit_reconcile"
+    }
+  }
+}

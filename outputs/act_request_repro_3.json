@@ -1,0 +1,66 @@
+{
+  "model_id": "spark-x2.6-1.7b",
+  "layout": "q8",
+  "results": [
+    {
+      "case_id": "LQ-01",
+      "initial_thinking_content_len": 0,
+      "upstream_act_request": {
+        "elapsed_ms": 4026,
+        "finish_reason": "stop",
+        "content_len": 231,
+        "reasoning_len": 841,
+        "content_preview": "{\n  \"case_id\": \"LQ-01\",\n  \"vendor_name\": \"BioReagent Lab Supply\",\n  \"currency\": \"RMB\",\n  \"unit_qty\": 200,\n  \"quoted_unit\": \"50mL无菌离心管\",\n  \"unit_price_rmb\": 3.50,\n  \"vat_rate\": 13,\n  \"shipping_rmb\": 0,\n  \"quoted_total_rmb",
+        "json_valid": true
+      },
+      "fixed_user_turn_relay": {
+        "elapsed_ms": 1211,
+        "finish_reason": "stop",
+        "content_len": 240,
+        "reasoning_len": 0,
+        "content_preview": "{\n  \"case_id\": \"LQ-01\",\n  \"vendor_name\": \"BioReagent Lab Supply\",\n  \"currency\": \"RMB\",\n  \"unit_qty\": \"200\",\n  \"quoted_unit\": \"50mL\",\n  \"unit_price_rmb\": \"3.50\",\n  \"vat_rate\": \"13%\",\n  \"shipping_rmb\": \"0.00\",\n  \"quoted_to",
+        "json_valid": true
+      }
+    },
+    {
+      "case_id": "LQ-02",
+      "initial_thinking_content_len": 0,
+      "upstream_act_request": {
+        "elapsed_ms": 2180,
+        "finish_reason": "stop",
+        "content_len": 233,
+        "reasoning_len": 347,
+        "content_preview": "{\n  \"case_id\": \"LQ-02\",\n  \"vendor_name\": \"SafeHands Scientific\",\n  \"currency\": \"RMB\",\n  \"unit_qty\": 40,\n  \"quoted_unit\": \"boxes\",\n  \"unit_price_rmb\": 28.00,\n  \"vat_rate\": 0.06,\n  \"shipping_rmb\": 25.00,\n  \"quoted_total_rm",
+        "json_valid": true
+      },
+      "fixed_user_turn_relay": {
+        "elapsed_ms": 1213,
+        "finish_reason": "stop",
+        "content_len": 241,
+        "reasoning_len": 0,
+        "content_preview": "{\n  \"case_id\": \"LQ-02\",\n  \"vendor_name\": \"SafeHands Scientific\",\n  \"currency\": \"RMB\",\n  \"unit_qty\": \"40\",\n  \"quoted_unit\": \"box\",\n  \"unit_price_rmb\": \"28.00\",\n  \"vat_rate\": \"0.06\",\n  \"shipping_rmb\": \"25.00\",\n  \"quoted_to",
+        "json_valid": true
+      }
+    },
+    {
+      "case_id": "LQ-03",
+      "initial_thinking_content_len": 0,
+      "upstream_act_request": {
+        "elapsed_ms": 4712,
+        "finish_reason": "length",
+        "content_len": 0,
+        "reasoning_len": 1412,
+        "content_preview": "",
+        "json_valid": false
+      },
+      "fixed_user_turn_relay": {
+        "elapsed_ms": 1151,
+        "finish_reason": "stop",
+        "content_len": 235,
+        "reasoning_len": 0,
+        "content_preview": "{\n  \"case_id\": \"LQ-03\",\n  \"vendor_name\": \"GeneCore Consumables\",\n  \"currency\": \"元\",\n  \"unit_qty\": \"50\",\n  \"quoted_unit\": \"块\",\n  \"unit_price_rmb\": \"18.00\",\n  \"vat_rate\": \"13%\",\n  \"shipping_rmb\": \"0.00\",\n  \"quoted_total_rm",
+        "json_valid": true
+      }
+    }
+  ]
+}

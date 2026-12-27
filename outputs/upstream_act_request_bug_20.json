@@ -1,0 +1,629 @@
+[
+  {
+    "case_id": "LQ-01",
+    "latency_ms": 34433,
+    "recovered": true,
+    "recovery_stage": "budget_forcing_act_step",
+    "json_valid": true,
+    "schema_valid": false,
+    "extraction": {
+      "case_id": "LQ-01",
+      "currency": "RMB",
+      "unit_qty": null,
+      "quoted_unit": "",
+      "unit_price_rmb": null,
+      "vat_rate": null,
+      "shipping_rmb": null,
+      "quoted_total_rmb": null,
+      "status": "NEEDS_HUMAN_REVIEW",
+      "issues": [
+        "EXTRACTION_FAILED"
+      ]
+    },
+    "final_status": "NEEDS_HUMAN_REVIEW",
+    "final_total_rmb": null,
+    "audit_issues": [
+      "MISSING_QUANTITY",
+      "MISSING_UNIT_PRICE",
+      "MISSING_VAT_RATE",
+      "MISSING_SHIPPING"
+    ],
+    "audit_notes": "Extracted quantity is missing. Unit price in RMB is missing or unconfirmed. VAT rate is missing or 'negotiable'. Shipping cost is missing or billed on actual receipt."
+  },
+  {
+    "case_id": "LQ-02",
+    "latency_ms": 18015,
+    "recovered": true,
+    "recovery_stage": "budget_forcing_act_step",
+    "json_valid": true,
+    "schema_valid": false,
+    "extraction": {
+      "case_id": "LQ-02",
+      "currency": "RMB",
+      "unit_qty": null,
+      "quoted_unit": "",
+      "unit_price_rmb": null,
+      "vat_rate": null,
+      "shipping_rmb": null,
+      "quoted_total_rmb": null,
+      "status": "NEEDS_HUMAN_REVIEW",
+      "issues": [
+        "EXTRACTION_FAILED"
+      ]
+    },
+    "final_status": "NEEDS_HUMAN_REVIEW",
+    "final_total_rmb": null,
+    "audit_issues": [
+      "MISSING_QUANTITY",
+      "MISSING_UNIT_PRICE",
+      "MISSING_VAT_RATE",
+      "MISSING_SHIPPING"
+    ],
+    "audit_notes": "Extracted quantity is missing. Unit price in RMB is missing or unconfirmed. VAT rate is missing or 'negotiable'. Shipping cost is missing or billed on actual receipt."
+  },
+  {
+    "case_id": "LQ-03",
+    "latency_ms": 18023,
+    "recovered": true,
+    "recovery_stage": "budget_forcing_act_step",
+    "json_valid": true,
+    "schema_valid": false,
+    "extraction": {
+      "case_id": "LQ-03",
+      "currency": "RMB",
+      "unit_qty": null,
+      "quoted_unit": "",
+      "unit_price_rmb": null,
+      "vat_rate": null,
+      "shipping_rmb": null,
+      "quoted_total_rmb": null,
+      "status": "NEEDS_HUMAN_REVIEW",
+      "issues": [
+        "EXTRACTION_FAILED"
+      ]
+    },
+    "final_status": "NEEDS_HUMAN_REVIEW",
+    "final_total_rmb": null,
+    "audit_issues": [
+      "MISSING_QUANTITY",
+      "MISSING_UNIT_PRICE",
+      "MISSING_VAT_RATE",
+      "MISSING_SHIPPING"
+    ],
+    "audit_notes": "Extracted quantity is missing. Unit price in RMB is missing or unconfirmed. VAT rate is missing or 'negotiable'. Shipping cost is missing or billed on actual receipt."
+  },
+  {
+    "case_id": "LQ-04",
+    "latency_ms": 17974,
+    "recovered": true,
+    "recovery_stage": "budget_forcing_act_step",
+    "json_valid": true,
+    "schema_valid": false,
+    "extraction": {
+      "case_id": "LQ-04",
+      "currency": "RMB",
+      "unit_qty": null,
+      "quoted_unit": "",
+      "unit_price_rmb": null,
+      "vat_rate": null,
+      "shipping_rmb": null,
+      "quoted_total_rmb": null,
+      "status": "NEEDS_HUMAN_REVIEW",
+      "issues": [
+        "EXTRACTION_FAILED"
+      ]
+    },
+    "final_status": "NEEDS_HUMAN_REVIEW",
+    "final_total_rmb": null,
+    "audit_issues": [
+      "MISSING_QUANTITY",
+      "MISSING_UNIT_PRICE",
+      "MISSING_VAT_RATE",
+      "MISSING_SHIPPING"
+    ],
+    "audit_notes": "Extracted quantity is missing. Unit price in RMB is missing or unconfirmed. VAT rate is missing or 'negotiable'. Shipping cost is missing or billed on actual receipt."
+  },
+  {
+    "case_id": "LQ-05",
+    "latency_ms": 17645,
+    "recovered": true,
+    "recovery_stage": "budget_forcing_act_step",
+    "json_valid": true,
+    "schema_valid": false,
+    "extraction": {
+      "case_id": "LQ-05",
+      "currency": "RMB",
+      "unit_qty": null,
+      "quoted_unit": "",
+      "unit_price_rmb": null,
+      "vat_rate": null,
+      "shipping_rmb": null,
+      "quoted_total_rmb": null,
+      "status": "NEEDS_HUMAN_REVIEW",
+      "issues": [
+        "EXTRACTION_FAILED"
+      ]
+    },
+    "final_status": "NEEDS_HUMAN_REVIEW",
+    "final_total_rmb": null,
+    "audit_issues": [
+      "MISSING_QUANTITY",
+      "MISSING_UNIT_PRICE",
+      "MISSING_VAT_RATE",
+      "MISSING_SHIPPING"
+    ],
+    "audit_notes": "Extracted quantity is missing. Unit price in RMB is missing or unconfirmed. VAT rate is missing or 'negotiable'. Shipping cost is missing or billed on actual receipt."
+  },
+  {
+    "case_id": "LQ-06",
+    "latency_ms": 17625,
+    "recovered": true,
+    "recovery_stage": "budget_forcing_act_step",
+    "json_valid": true,
+    "schema_valid": false,
+    "extraction": {
+      "case_id": "LQ-06",
+      "currency": "RMB",
+      "unit_qty": null,
+      "quoted_unit": "",
+      "unit_price_rmb": null,
+      "vat_rate": null,
+      "shipping_rmb": null,
+      "quoted_total_rmb": null,
+      "status": "NEEDS_HUMAN_REVIEW",
+      "issues": [
+        "EXTRACTION_FAILED"
+      ]
+    },
+    "final_status": "NEEDS_HUMAN_REVIEW",
+    "final_total_rmb": null,
+    "audit_issues": [
+      "UNIT_MISMATCH",
+      "MISSING_QUANTITY",
+      "MISSING_UNIT_PRICE",
+      "MISSING_VAT_RATE",
+      "MISSING_SHIPPING"
+    ],
+    "audit_notes": "Source text contains packaging unit mismatch cue while extracted unit was blank. Extracted quantity is missing. Unit price in RMB is missing or unconfirmed. VAT rate is missing or 'negotiable'. Shipping cost is missing or billed on actual receipt."
+  },
+  {
+    "case_id": "LQ-07",
+    "latency_ms": 17663,
+    "recovered": true,
+    "recovery_stage": "budget_forcing_act_step",
+    "json_valid": true,
+    "schema_valid": false,
+    "extraction": {
+      "case_id": "LQ-07",
+      "currency": "RMB",
+      "unit_qty": null,
+      "quoted_unit": "",
+      "unit_price_rmb": null,
+      "vat_rate": null,
+      "shipping_rmb": null,
+      "quoted_total_rmb": null,
+      "status": "NEEDS_HUMAN_REVIEW",
+      "issues": [
+        "EXTRACTION_FAILED"
+      ]
+    },
+    "final_status": "NEEDS_HUMAN_REVIEW",
+    "final_total_rmb": null,
+    "audit_issues": [
+      "UNIT_MISMATCH",
+      "MISSING_QUANTITY",
+      "MISSING_UNIT_PRICE",
+      "MISSING_VAT_RATE",
+      "MISSING_SHIPPING"
+    ],
+    "audit_notes": "Source text contains packaging unit mismatch cue while extracted unit was blank. Extracted quantity is missing. Unit price in RMB is missing or unconfirmed. VAT rate is missing or 'negotiable'. Shipping cost is missing or billed on actual receipt."
+  },
+  {
+    "case_id": "LQ-08",
+    "latency_ms": 17648,
+    "recovered": true,
+    "recovery_stage": "budget_forcing_act_step",
+    "json_valid": true,
+    "schema_valid": false,
+    "extraction": {
+      "case_id": "LQ-08",
+      "currency": "RMB",
+      "unit_qty": null,
+      "quoted_unit": "",
+      "unit_price_rmb": null,
+      "vat_rate": null,
+      "shipping_rmb": null,
+      "quoted_total_rmb": null,
+      "status": "NEEDS_HUMAN_REVIEW",
+      "issues": [
+        "EXTRACTION_FAILED"
+      ]
+    },
+    "final_status": "NEEDS_HUMAN_REVIEW",
+    "final_total_rmb": null,
+    "audit_issues": [
+      "MISSING_QUANTITY",
+      "MISSING_UNIT_PRICE",
+      "MISSING_VAT_RATE",
+      "MISSING_SHIPPING"
+    ],
+    "audit_notes": "Extracted quantity is missing. Unit price in RMB is missing or unconfirmed. VAT rate is missing or 'negotiable'. Shipping cost is missing or billed on actual receipt."
+  },
+  {
+    "case_id": "LQ-09",
+    "latency_ms": 17687,
+    "recovered": true,
+    "recovery_stage": "budget_forcing_act_step",
+    "json_valid": true,
+    "schema_valid": false,
+    "extraction": {
+      "case_id": "LQ-09",
+      "currency": "RMB",
+      "unit_qty": null,
+      "quoted_unit": "",
+      "unit_price_rmb": null,
+      "vat_rate": null,
+      "shipping_rmb": null,
+      "quoted_total_rmb": null,
+      "status": "NEEDS_HUMAN_REVIEW",
+      "issues": [
+        "EXTRACTION_FAILED"
+      ]
+    },
+    "final_status": "NEEDS_HUMAN_REVIEW",
+    "final_total_rmb": null,
+    "audit_issues": [
+      "MISSING_QUANTITY",
+      "MISSING_UNIT_PRICE",
+      "MISSING_VAT_RATE",
+      "MISSING_SHIPPING"
+    ],
+    "audit_notes": "Extracted quantity is missing. Unit price in RMB is missing or unconfirmed. VAT rate is missing or 'negotiable'. Shipping cost is missing or billed on actual receipt."
+  },
+  {
+    "case_id": "LQ-10",
+    "latency_ms": 17710,
+    "recovered": true,
+    "recovery_stage": "budget_forcing_act_step",
+    "json_valid": true,
+    "schema_valid": false,
+    "extraction": {
+      "case_id": "LQ-10",
+      "currency": "RMB",
+      "unit_qty": null,
+      "quoted_unit": "",
+      "unit_price_rmb": null,
+      "vat_rate": null,
+      "shipping_rmb": null,
+      "quoted_total_rmb": null,
+      "status": "NEEDS_HUMAN_REVIEW",
+      "issues": [
+        "EXTRACTION_FAILED"
+      ]
+    },
+    "final_status": "NEEDS_HUMAN_REVIEW",
+    "final_total_rmb": null,
+    "audit_issues": [
+      "MISSING_QUANTITY",
+      "MISSING_UNIT_PRICE",
+      "MISSING_VAT_RATE",
+      "MISSING_SHIPPING"
+    ],
+    "audit_notes": "Extracted quantity is missing. Unit price in RMB is missing or unconfirmed. VAT rate is missing or 'negotiable'. Shipping cost is missing or billed on actual receipt."
+  },
+  {
+    "case_id": "LQ-11",
+    "latency_ms": 17703,
+    "recovered": true,
+    "recovery_stage": "budget_forcing_act_step",
+    "json_valid": true,
+    "schema_valid": false,
+    "extraction": {
+      "case_id": "LQ-11",
+      "currency": "RMB",
+      "unit_qty": null,
+      "quoted_unit": "",
+      "unit_price_rmb": null,
+      "vat_rate": null,
+      "shipping_rmb": null,
+      "quoted_total_rmb": null,
+      "status": "NEEDS_HUMAN_REVIEW",
+      "issues": [
+        "EXTRACTION_FAILED"
+      ]
+    },
+    "final_status": "NEEDS_HUMAN_REVIEW",
+    "final_total_rmb": null,
+    "audit_issues": [
+      "MISSING_QUANTITY",
+      "MISSING_UNIT_PRICE",
+      "MISSING_VAT_RATE",
+      "MISSING_SHIPPING"
+    ],
+    "audit_notes": "Extracted quantity is missing. Unit price in RMB is missing or unconfirmed. VAT rate is missing or 'negotiable'. Shipping cost is missing or billed on actual receipt."
+  },
+  {
+    "case_id": "LQ-12",
+    "latency_ms": 17694,
+    "recovered": true,
+    "recovery_stage": "budget_forcing_act_step",
+    "json_valid": true,
+    "schema_valid": false,
+    "extraction": {
+      "case_id": "LQ-12",
+      "currency": "RMB",
+      "unit_qty": null,
+      "quoted_unit": "",
+      "unit_price_rmb": null,
+      "vat_rate": null,
+      "shipping_rmb": null,
+      "quoted_total_rmb": null,
+      "status": "NEEDS_HUMAN_REVIEW",
+      "issues": [
+        "EXTRACTION_FAILED"
+      ]
+    },
+    "final_status": "NEEDS_HUMAN_REVIEW",
+    "final_total_rmb": null,
+    "audit_issues": [
+      "MISSING_QUANTITY",
+      "MISSING_UNIT_PRICE",
+      "MISSING_VAT_RATE",
+      "MISSING_SHIPPING"
+    ],
+    "audit_notes": "Extracted quantity is missing. Unit price in RMB is missing or unconfirmed. VAT rate is missing or 'negotiable'. Shipping cost is missing or billed on actual receipt."
+  },
+  {
+    "case_id": "LQ-13",
+    "latency_ms": 17702,
+    "recovered": true,
+    "recovery_stage": "budget_forcing_act_step",
+    "json_valid": true,
+    "schema_valid": false,
+    "extraction": {
+      "case_id": "LQ-13",
+      "currency": "RMB",
+      "unit_qty": null,
+      "quoted_unit": "",
+      "unit_price_rmb": null,
+      "vat_rate": null,
+      "shipping_rmb": null,
+      "quoted_total_rmb": null,
+      "status": "NEEDS_HUMAN_REVIEW",
+      "issues": [
+        "EXTRACTION_FAILED"
+      ]
+    },
+    "final_status": "NEEDS_HUMAN_REVIEW",
+    "final_total_rmb": null,
+    "audit_issues": [
+      "MISSING_QUANTITY",
+      "MISSING_UNIT_PRICE",
+      "MISSING_VAT_RATE",
+      "MISSING_SHIPPING"
+    ],
+    "audit_notes": "Extracted quantity is missing. Unit price in RMB is missing or unconfirmed. VAT rate is missing or 'negotiable'. Shipping cost is missing or billed on actual receipt."
+  },
+  {
+    "case_id": "LQ-14",
+    "latency_ms": 17699,
+    "recovered": true,
+    "recovery_stage": "budget_forcing_act_step",
+    "json_valid": true,
+    "schema_valid": false,
+    "extraction": {
+      "case_id": "LQ-14",
+      "currency": "RMB",
+      "unit_qty": null,
+      "quoted_unit": "",
+      "unit_price_rmb": null,
+      "vat_rate": null,
+      "shipping_rmb": null,
+      "quoted_total_rmb": null,
+      "status": "NEEDS_HUMAN_REVIEW",
+      "issues": [
+        "EXTRACTION_FAILED"
+      ]
+    },
+    "final_status": "NEEDS_HUMAN_REVIEW",
+    "final_total_rmb": null,
+    "audit_issues": [
+      "MISSING_QUANTITY",
+      "MISSING_UNIT_PRICE",
+      "MISSING_VAT_RATE",
+      "MISSING_SHIPPING"
+    ],
+    "audit_notes": "Extracted quantity is missing. Unit price in RMB is missing or unconfirmed. VAT rate is missing or 'negotiable'. Shipping cost is missing or billed on actual receipt."
+  },
+  {
+    "case_id": "LQ-15",
+    "latency_ms": 17816,
+    "recovered": true,
+    "recovery_stage": "budget_forcing_act_step",
+    "json_valid": true,
+    "schema_valid": false,
+    "extraction": {
+      "case_id": "LQ-15",
+      "currency": "RMB",
+      "unit_qty": null,
+      "quoted_unit": "",
+      "unit_price_rmb": null,
+      "vat_rate": null,
+      "shipping_rmb": null,
+      "quoted_total_rmb": null,
+      "status": "NEEDS_HUMAN_REVIEW",
+      "issues": [
+        "EXTRACTION_FAILED"
+      ]
+    },
+    "final_status": "NEEDS_HUMAN_REVIEW",
+    "final_total_rmb": null,
+    "audit_issues": [
+      "MISSING_QUANTITY",
+      "MISSING_UNIT_PRICE",
+      "MISSING_VAT_RATE",
+      "MISSING_SHIPPING",
+      "MISSING_URGENT_LEADTIME"
+    ],
+    "audit_notes": "Extracted quantity is missing. Unit price in RMB is missing or unconfirmed. VAT rate is missing or 'negotiable'. Shipping cost is missing or billed on actual receipt. Urgent item lacks a confirmed delivery lead time."
+  },
+  {
+    "case_id": "LQ-16",
+    "latency_ms": 18184,
+    "recovered": true,
+    "recovery_stage": "budget_forcing_act_step",
+    "json_valid": true,
+    "schema_valid": false,
+    "extraction": {
+      "case_id": "LQ-16",
+      "currency": "RMB",
+      "unit_qty": null,
+      "quoted_unit": "",
+      "unit_price_rmb": null,
+      "vat_rate": null,
+      "shipping_rmb": null,
+      "quoted_total_rmb": null,
+      "status": "NEEDS_HUMAN_REVIEW",
+      "issues": [
+        "EXTRACTION_FAILED"
+      ]
+    },
+    "final_status": "NEEDS_HUMAN_REVIEW",
+    "final_total_rmb": null,
+    "audit_issues": [
+      "MISSING_QUANTITY",
+      "MISSING_UNIT_PRICE",
+      "MISSING_VAT_RATE",
+      "MISSING_SHIPPING",
+      "URGENCY_CONFLICT"
+    ],
+    "audit_notes": "Extracted quantity is missing. Unit price in RMB is missing or unconfirmed. VAT rate is missing or 'negotiable'. Shipping cost is missing or billed on actual receipt. Urgent request conflicts with vendor lead-time constraint."
+  },
+  {
+    "case_id": "LQ-17",
+    "latency_ms": 18576,
+    "recovered": true,
+    "recovery_stage": "budget_forcing_act_step",
+    "json_valid": true,
+    "schema_valid": false,
+    "extraction": {
+      "case_id": "LQ-17",
+      "currency": "RMB",
+      "unit_qty": null,
+      "quoted_unit": "",
+      "unit_price_rmb": null,
+      "vat_rate": null,
+      "shipping_rmb": null,
+      "quoted_total_rmb": null,
+      "status": "NEEDS_HUMAN_REVIEW",
+      "issues": [
+        "EXTRACTION_FAILED"
+      ]
+    },
+    "final_status": "NEEDS_HUMAN_REVIEW",
+    "final_total_rmb": null,
+    "audit_issues": [
+      "MISSING_QUANTITY",
+      "MISSING_UNIT_PRICE",
+      "MISSING_VAT_RATE",
+      "MISSING_SHIPPING",
+      "DUPLICATE_QUOTE"
+    ],
+    "audit_notes": "Extracted quantity is missing. Unit price in RMB is missing or unconfirmed. VAT rate is missing or 'negotiable'. Shipping cost is missing or billed on actual receipt. Matches earlier quote LQ-02 for same vendor/item/date."
+  },
+  {
+    "case_id": "LQ-18",
+    "latency_ms": 18896,
+    "recovered": true,
+    "recovery_stage": "budget_forcing_act_step",
+    "json_valid": true,
+    "schema_valid": false,
+    "extraction": {
+      "case_id": "LQ-18",
+      "currency": "RMB",
+      "unit_qty": null,
+      "quoted_unit": "",
+      "unit_price_rmb": null,
+      "vat_rate": null,
+      "shipping_rmb": null,
+      "quoted_total_rmb": null,
+      "status": "NEEDS_HUMAN_REVIEW",
+      "issues": [
+        "EXTRACTION_FAILED"
+      ]
+    },
+    "final_status": "NEEDS_HUMAN_REVIEW",
+    "final_total_rmb": null,
+    "audit_issues": [
+      "NON_RMB_CURRENCY",
+      "MISSING_QUANTITY",
+      "MISSING_UNIT_PRICE",
+      "MISSING_VAT_RATE",
+      "MISSING_SHIPPING"
+    ],
+    "audit_notes": "Currency is RMB; RMB exchange rate not locked. Extracted quantity is missing. Unit price in RMB is missing or unconfirmed. VAT rate is missing or 'negotiable'. Shipping cost is missing or billed on actual receipt."
+  },
+  {
+    "case_id": "LQ-19",
+    "latency_ms": 18971,
+    "recovered": true,
+    "recovery_stage": "budget_forcing_act_step",
+    "json_valid": true,
+    "schema_valid": false,
+    "extraction": {
+      "case_id": "LQ-19",
+      "currency": "RMB",
+      "unit_qty": null,
+      "quoted_unit": "",
+      "unit_price_rmb": null,
+      "vat_rate": null,
+      "shipping_rmb": null,
+      "quoted_total_rmb": null,
+      "status": "NEEDS_HUMAN_REVIEW",
+      "issues": [
+        "EXTRACTION_FAILED"
+      ]
+    },
+    "final_status": "NEEDS_HUMAN_REVIEW",
+    "final_total_rmb": null,
+    "audit_issues": [
+      "MISSING_QUANTITY",
+      "MISSING_UNIT_PRICE",
+      "MISSING_VAT_RATE",
+      "MISSING_SHIPPING",
+      "PRICE_CONFLICT_UNCONFIRMED"
+    ],
+    "audit_notes": "Extracted quantity is missing. Unit price in RMB is missing or unconfirmed. VAT rate is missing or 'negotiable'. Shipping cost is missing or billed on actual receipt. Conflicting verbal vs written unit price requires confirmation."
+  },
+  {
+    "case_id": "LQ-20",
+    "latency_ms": 18635,
+    "recovered": true,
+    "recovery_stage": "budget_forcing_act_step",
+    "json_valid": true,
+    "schema_valid": false,
+    "extraction": {
+      "case_id": "LQ-20",
+      "currency": "RMB",
+      "unit_qty": null,
+      "quoted_unit": "",
+      "unit_price_rmb": null,
+      "vat_rate": null,
+      "shipping_rmb": null,
+      "quoted_total_rmb": null,
+      "status": "NEEDS_HUMAN_REVIEW",
+      "issues": [
+        "EXTRACTION_FAILED"
+      ]
+    },
+    "final_status": "NEEDS_HUMAN_REVIEW",
+    "final_total_rmb": null,
+    "audit_issues": [
+      "MISSING_QUANTITY",
+      "MISSING_UNIT_PRICE",
+      "MISSING_VAT_RATE",
+      "MISSING_SHIPPING"
+    ],
+    "audit_notes": "Extracted quantity is missing. Unit price in RMB is missing or unconfirmed. VAT rate is missing or 'negotiable'. Shipping cost is missing or billed on actual receipt."
+  }
+]
